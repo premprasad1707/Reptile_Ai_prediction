@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+tmp_repo/
+tmp_repo_access/
+tmp_repo_access2/
+tmp_repo_full/
+models/
